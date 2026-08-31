@@ -39,3 +39,7 @@ coverage/
 
 .env
 .env.local
+
+.dfmt/
+.claude/
+Asset/fontawesome-1/

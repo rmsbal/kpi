@@ -7,17 +7,16 @@ class ProjectController extends BaseController
 {
     public function index()
     {
-        $projects = $this->projectDataService->getKpiProjects();
+        $projects = $this->projectModel->getAll();
 
         $this->response->html(
             $this->helper->layout->app(
                 'KPI:project/project_list',
                 [
-                    'title'    => 'Project Departments',
+                    'title'    => t('Project Departments'),
                     'projects' => $projects,
                 ]
             )
-
         );
     }
 }
